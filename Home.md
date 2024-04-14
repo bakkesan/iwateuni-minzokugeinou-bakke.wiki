@@ -20,6 +20,7 @@ Welcome to the iwateuni-minzokugeinou-bakke wiki!
 
 ```python
 print("Hello, World!")
+```
 
 
 
