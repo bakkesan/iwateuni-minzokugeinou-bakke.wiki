@@ -1,4 +1,28 @@
 Welcome to the iwateuni-minzokugeinou-bakke wiki!
+
+
+# 見出し1
+## 見出し2
+### 見出し3
+
+1. アイテム1
+2. アイテム2
+   - サブアイテム1
+   - サブアイテム2
+*斜体* または _斜体_
+**太字** または __太字__
+
+[GitHub](https://github.com/)
+
+![GitHubロゴ](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
+
+インラインコード: `print("Hello, World!")`
+
+```python
+print("Hello, World!")
+
+
+
 <h1>HTML記述できる？</h1>
 # 各ファイルについて
 
