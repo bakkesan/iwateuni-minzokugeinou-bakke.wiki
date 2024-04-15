@@ -1,1 +1,1 @@
-shell of windowsOS or Terminal of macOS.
+Shell of windows or Terminal of macOS.
