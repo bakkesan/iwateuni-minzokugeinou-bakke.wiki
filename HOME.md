@@ -1,9 +1,9 @@
-Welcome to the iwateuni-minzokugeinou-bakke wiki!
 
+# 目次
 
-# 見出し1
-## 見出し2
-### 見出し3
+* GitHubについて
+* Windows Power Shell
+* 
 
 1. アイテム1
 2. アイテム2
